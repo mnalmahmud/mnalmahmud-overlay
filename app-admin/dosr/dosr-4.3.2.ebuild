@@ -11,21 +11,22 @@ CRATES="
 	bitflags@1.3.2
 	bitflags@2.13.2
 	block-buffer@0.12.1
-	bon-macros@3.10.1
-	bon@3.10.1
+	bon-macros@3.10.3
+	bon@3.10.3
 	bstr@1.13.1
 	bytecheck@0.8.3
 	bytecheck_derive@0.8.3
 	capctl@0.2.4
-	cbor4ii@1.2.3
-	cfg-if@1.0.4
+	cbor4ii@1.2.4
+	cc@1.10.0
+	cfg-if@1.0.5
 	cfg_aliases@0.2.2
-	clap@4.6.6
-	clap_builder@4.6.6
-	clap_derive@4.6.4
-	clap_lex@1.1.0
-	const_format@0.2.36
-	const_format_proc_macros@0.2.34
+	clap@4.6.7
+	clap_builder@4.6.7
+	clap_derive@4.6.7
+	clap_lex@1.1.1
+	const_format@0.2.37
+	const_format_proc_macros@0.2.37
 	const_panic@0.2.17
 	cpufeatures@0.3.1
 	crossbeam-utils@0.8.23
@@ -33,17 +34,16 @@ CRATES="
 	darling@0.24.1
 	darling_core@0.24.1
 	darling_macro@0.24.1
-	defmt-macros@1.1.1
-	defmt-parser@1.0.0
-	defmt@1.1.1
 	digest@0.11.3
 	enumflags2@0.7.12
 	enumflags2_derive@0.7.12
 	env_filter@2.0.0
 	env_logger@0.11.11
-	equivalent@1.0.2
+	equivalent@1.0.3
+	find-msvc-tools@0.1.15
 	glob@0.3.4
-	globset@0.4.20
+	globset@0.4.21
+	goblin@0.10.7
 	hashbrown@0.17.1
 	heck@0.5.0
 	hex@0.4.3
@@ -51,15 +51,15 @@ CRATES="
 	ident_case@1.0.1
 	indexmap@2.14.2
 	itoa@1.0.18
-	jiff-core@0.1.0
-	jiff-static@0.2.37
-	jiff@0.2.37
+	jiff-core@1.1.0
+	jiff-static@1.1.0
+	jiff@1.1.0
 	konst@0.2.20
 	konst@0.4.3
 	konst_macro_rules@0.2.19
 	konst_proc_macros@0.4.1
 	landlock@0.4.7
-	libc@0.2.189
+	libc@0.2.191
 	libpam-sys-helpers@0.2.0
 	libpam-sys-impls@0.2.0
 	libpam-sys@0.2.0
@@ -70,16 +70,19 @@ CRATES="
 	munge@0.4.7
 	munge_macro@0.4.7
 	nix@0.31.3
-	nonstick2@0.1.3
-	pest@2.9.1
-	pest_derive@2.9.1
-	pest_generator@2.9.1
-	pest_meta@2.9.1
+	nonstick2@0.1.5
+	pest@2.9.5
+	pest_derive@2.9.5
+	pest_generator@2.9.5
+	pest_meta@2.9.5
+	pest_stack_guard@1.0.0
 	pkg-config@0.3.34
+	plain@0.2.3
 	portable-atomic-util@0.2.8
 	portable-atomic@1.15.0
 	prettyplease@0.3.0
 	proc-macro2@1.0.107
+	psm@0.1.24
 	ptr_meta@0.3.2
 	ptr_meta_derive@0.3.2
 	quote@1.0.47
@@ -88,32 +91,38 @@ CRATES="
 	regex-syntax@0.8.11
 	regex@1.13.1
 	rend@0.5.4
-	ringbuf@0.4.8
+	ringbuf@0.5.3
 	rkyv@0.8.18
 	rkyv_derive@0.8.18
+	scroll@0.13.0
+	scroll_derive@0.13.1
 	semver@1.0.28
 	serde@1.0.229
 	serde_core@1.0.229
 	serde_derive@1.0.229
-	serde_json@1.0.151
+	serde_json@1.0.154
 	serde_test@1.0.177
-	sha2@0.11.0
+	sha2@0.11.1
 	shell-words@1.1.1
+	shlex@2.0.1
 	simdutf8@0.1.5
+	stacker@0.1.25
 	strsim@0.11.1
 	syn@2.0.119
-	syn@3.0.5
+	syn@3.0.9
 	test-log-core@0.2.21
 	test-log-macros@0.2.21
 	test-log@0.2.21
-	thiserror-impl@2.0.20
-	thiserror@2.0.20
+	thiserror-impl@2.0.21
+	thiserror@2.0.21
 	tinyvec@1.13.3
 	typenum@1.20.1
 	typewit@1.15.2
 	ucd-trie@0.1.7
-	unicode-ident@1.0.24
+	unicode-ident@1.0.27
 	unicode-xid@0.2.6
+	windows-link@0.2.1
+	windows-sys@0.61.2
 	zmij@1.0.23
 "
 
